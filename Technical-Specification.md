@@ -1,0 +1,1 @@
+# Technical Specification of jquery.ime
