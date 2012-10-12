@@ -155,7 +155,19 @@ The save, load apis exposed by `$.ime.preferences` should be overridden if we wa
 
 
 ## User Interface
+
 ### Input method selection
+
+If there is a preferred input method from previous selections, it will selected by default on focus. If not, the default input method for current language will be selected. The selected input method will be indicated by a tick mark.
+
+The input method can be enabled and disabled using a single short cut key `CONTROL+M`. Alternatively, it can be disabled using the menu link to use system input method.
+
 ### Language Selection
+
+All registered languages will be shown in the selector menu, by default. But  it is possible to set the languages to be shown using input method configuration.
+
+Once a language is cliked, it will be hidden from the language list. The language will be title for the menu, available input methods for the language will be listed for user selection.
+
 ### Persisting language and input method selection
 
+When user navigates from one editable area to another, the language preference and input method choice for that language will be remembered with the help of preferences system.
