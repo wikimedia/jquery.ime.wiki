@@ -137,8 +137,22 @@ $.extend( $.ime.sources, {
 The `name` values will appear in the input method selector menu. `source` is the path to the input method definition file.
 
 ### Loading an input method dynamically
+
 ### Binding to editable elements
+
+JQuery plugin function `$.fn.ime` can be used to bind jQuery.ime to an edit area. Eg:
+
+```javascript
+$( 'jquery selector' ).ime()
+```
+
 ### input method and language preferences
+
+`$.ime.preferences` abstracts the preference persisting. It exposes apis to set the input method, language preferences. This preference values are used for remembering the language selection when user navigates to another text boxes from one.
+
+The save, load apis exposed by `$.ime.preferences` should be overridden if we want to persist the preferences in multiple visits to the page or even remembering across pages. The object to save it cookie or localstotorage or any custom storage mechanism is `$.ime.preferences.registry`. It is a json object.
+
+
 
 ## User Interface
 ### Input method selection
