@@ -138,6 +138,8 @@ The `name` values will appear in the input method selector menu. `source` is the
 
 ### Loading an input method dynamically
 
+No input method is pre loaded until user select an input method. Input methods are loaded using ajax calls, once loaded the selected input method name appears at the bottom of the textarea or input box.
+
 ### Binding to editable elements
 
 JQuery plugin function `$.fn.ime` can be used to bind jQuery.ime to an edit area. Eg:
