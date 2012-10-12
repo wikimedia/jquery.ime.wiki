@@ -1,5 +1,3 @@
-## Technical Specification of jquery.ime
-
 ### Input method definition
 
 Input methods are defined in javascript files. An input method is a javascript
