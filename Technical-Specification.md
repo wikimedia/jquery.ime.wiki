@@ -136,6 +136,16 @@ $.extend( $.ime.sources, {
 
 The `name` values will appear in the input method selector menu. `source` is the path to the input method definition file.
 
+If one input method depends on another keyboard, you can specify the dependency as follows
+
+```javascript
+'mai-inscript': {
+	name: 'InScript',
+	source: 'rules/mai/mai-inscript.js',
+	depends: 'hi-inscript'
+},
+```
+
 ### Loading an input method dynamically
 
 No input method is pre loaded until user select an input method. Input methods are loaded using ajax calls, once loaded the selected input method name appears at the bottom of the textarea or input box.
