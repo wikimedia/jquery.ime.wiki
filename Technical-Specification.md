@@ -107,7 +107,7 @@ $.extend( $.ime.languages, {
 		autonym: 'বাংলা',
 		inputmethods: ['bn-avro', 'bn-inscript', 'bn-nkb', 'bn-probhat']
 	}
-}
+});
 ```
 If user did not select any input methods for Bengali language, the first one from `inputmethods` array will be default input method.
 
@@ -131,7 +131,7 @@ $.extend( $.ime.sources, {
 		name: 'Probhat',
 		source: 'rules/bn/bn-probhat.js'
 	}
-}
+});
 ```
 
 The `name` values will appear in the input method selector menu. `source` is the path to the input method definition file.
