@@ -5,7 +5,7 @@
 ## इनस्क्रिप्ट
 # አማርኛ
 ## Transliteration
-# Arabic
+# العربية
 ## Arabic
 # অসমীয়া
 ## প্ৰতিৰূপান্তৰণ
@@ -41,7 +41,7 @@
 ## Deutsch
 # English
 ## International Phonetic Alphabet - SIL
-# Greek
+# Ελληνικά
 ## Greek kbd
 # Esperanto
 ## Transliteration
@@ -72,9 +72,9 @@
 ## इनस्क्रिप्ट
 ## बोलनागरी
 ## phonetic
-# Croatian
+# Hrvatski
 ## Croatian kbd
-# Armenian
+# Հայերեն
 ## Armenian kbd
 # छत्तीसगढ़ी
 ## लिप्यंतरण
@@ -89,7 +89,7 @@
 ## Georgian kbd
 # адыгэбзэ (къэбэрдеибзэ)
 ## Palochka
-# Kazak
+# Қазақша
 ## Kazak kbd
 ## Kazak Arabic
 # ಕನ್ನಡ
@@ -97,7 +97,7 @@
 ## Inscript
 ## KGP/Nudi/KP Rao
 ## ಇನ್‌ಸ್ಕ್ರಿಪ್ಟ್ ೨
-# Kashmiri
+# कॉशुर / کٲشُر
 ## इनस्क्रिप्ट
 ## kbd
 # कोंकणी
@@ -106,7 +106,7 @@
 ## Palochka
 # лезги
 ## Palochka
-# Lao
+# ລາວ
 ## Lao kbd
 # मैथिली
 ## इनस्क्रिप्ट
@@ -121,7 +121,7 @@
 ## इनस्क्रिप्ट २
 ## इनस्क्रिप्ट
 ## phonetic
-# Myanmar
+# မြန်မာဘာသာ
 ## Myanmar kbd
 # नेपाली
 ## Transliteration
@@ -169,9 +169,9 @@
 # සිංහල
 ## Singlish
 ## Wijesekara
-# Slovak
+# Slovenčina
 ## Slovak kbd
-# Serbian
+# Српски / srpski
 ## Serbian kbd
 # Svenska
 ## Normal forms
@@ -192,11 +192,11 @@
 ## ปัตตะโชติ
 # цӀаӀхна миз
 ## Palochka
-# Ukranian
+# Українська
 ## Ukranian kbd
-# Ughyur
+# ئۇيغۇرچە / Uyghurche
 ## Uyghur kbd
 # اردو
 ## Transliteration
-# Uzbek
+# Oʻzbekcha
 ## Uzbek kbd
