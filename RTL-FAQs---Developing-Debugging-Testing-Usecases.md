@@ -4,6 +4,11 @@
 - Firefox
 	* Press ```Ctrl```+```Shift```+```X```, on Mac it would be ```Option```+```Shift```+```X```
 - Chrome
+	* RTLing individual textfield/textarea/contenteditable.
+		* Right Click > Choose 'Writing Direction' > Choose 'Right to Left'. See attached screenshot below.
+		![screen shot 2013-09-14 at 6 09 23 pm](https://f.cloud.github.com/assets/738746/1143408/f42f5ffe-1d3a-11e3-81ab-ab502cf29d75.png)
+
+
 - Safari
 - IE
 
