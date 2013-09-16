@@ -1,4 +1,4 @@
-### How do we enable RTL (Right-to-Left) writing ?
+### 1. How do we enable RTL (Right-to-Left) writing ?
 
 #### As an enduser.
 ##### Firefox
