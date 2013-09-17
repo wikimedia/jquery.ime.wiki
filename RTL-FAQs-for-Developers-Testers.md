@@ -14,7 +14,7 @@
 ##### IE
 
 #### As a developer
-Quickest way to enable your page to to support RTL writing is adding ```dir="rtl"``` attribute in ```body``` tag. You page would looks something like this after the attribute has been added.
+Quickest way to enable your page to support RTL writing is adding ```dir="rtl"``` attribute in ```body``` tag. You page would looks something like this after the attribute has been added.
 
 ```html
 <body dir="rtl">
