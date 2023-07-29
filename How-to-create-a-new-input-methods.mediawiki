@@ -26,4 +26,4 @@
 * Once you upload it, it will do automatic tests, and if it fail, the code won't get reviewed until you fix the code again.
 
 === Testing locally ===
-{{sect-stub}}
+
