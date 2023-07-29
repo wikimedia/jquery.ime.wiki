@@ -57,7 +57,7 @@ More examples
 	[ '([ക-ഹ])a', '$1ാ' ]
 	[ '(([ൺ-ൿം])\u200c+)?I', '$2ഐ' ]
 ```
-In the above example, $1, $1 etc are according to the normal regular expression replace syntax
+In the above example, $1, $2 etc are according to the normal regular expression replace syntax
 
 The second member of pattern can be a function as well. For eg:
 ```javascript
