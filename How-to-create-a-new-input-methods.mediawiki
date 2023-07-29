@@ -9,7 +9,7 @@
 * Look for the subfolder with the language code of the language you wish to add.
 ** If there's already exist that language code, you just need to go to the next step
 ** If there's no folder with that language code, you need to create one.
-* In that subfolder, you need to create a js file in the format of <languagecode>-<descriptor>.js, where descriptor could be anything, like Tamil language has several input methods, called "ta-99.js", "ta-bamini.js", "ta-inscript.js", "ta-inscript2.js", "ta-transliteration.js". Other descriptors like -kbd, -keyboard, -normforms, -phonetic, -tilde, are also common.
+* In that subfolder, you need to create a js file in the format of [languagecode]-[descriptor].js, where descriptor could be anything, like Tamil language has several input methods, called "ta-99.js", "ta-bamini.js", "ta-inscript.js", "ta-inscript2.js", "ta-transliteration.js" (in the folder "rules/ta/"). Other descriptors like -kbd, -keyboard, -normforms, -phonetic, -tilde, are also common.
 * See the [[Technical-Specification]] on how this file works. Otherwise, you could just copy from other language input methods, and adapt it.
 
 == Src ==
