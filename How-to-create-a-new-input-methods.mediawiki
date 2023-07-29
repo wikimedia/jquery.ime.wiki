@@ -2,6 +2,7 @@
 # Create a new branch for your new input method
 # You need to create a layout file in the "rules" subfolder, and you need to edit the "jquery.ime.inputmethods.js" in the "src" folder.
 # Additionally you need to add a test in "jquery.ime.test.fixtures.js" in "test" folder
+# Make sure it passed your test, (locally and) in the automatic test
 # Publish the branch and ask for a Pull Request (PR)
 # Wait until the automatic tests is passed, and the code is reviewed and merged, and the input method is shipped to the production server.
 
@@ -27,3 +28,4 @@
 
 === Testing locally ===
 
+(section-stub)
