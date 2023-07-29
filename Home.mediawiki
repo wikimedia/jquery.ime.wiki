@@ -1,0 +1,5 @@
+Welcome to the jquery.ime wiki!
+
+Contents of this wiki:
+* [[Technical-Specification]]
+* [[RTL-FAQs-for-Developers-Testers]]
