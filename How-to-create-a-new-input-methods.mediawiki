@@ -29,7 +29,7 @@
 === Testing and debugging locally ===
 * Install Python 3
 * Run "python3 -m http.server". It will create a little web server. It's supposed to show you a URL, probably something like http://0.0.0.0:8000/. Open a private window on your browser, go to that URL, and go to the examples directory.
-** (if "python3 -m http.server", try "python -m http.server")
-** (if http://0.0.0.0:8000/, try http://127.0.0.1:8000/)
+** (if "python3 -m http.server" doesn't work, try "python -m http.server")
+** (if http://0.0.0.0:8000/ doesn't work, try http://127.0.0.1:8000/)
 * (It's important to use a private window, because you are going to change the code all the time, and since this web browser is super-basic, the browser is going to be stupid about caching, and load the old version.)
 * Test / debugging locally at http://127.0.0.1:8000/examples/
