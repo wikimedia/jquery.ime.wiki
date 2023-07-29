@@ -27,5 +27,7 @@
 * Once you upload it, it will do automatic tests, and if it fail, the code won't get reviewed until you fix the code again.
 
 === Testing locally ===
-
-(section-stub)
+* Install Python 3
+* Run "python3 -m http.server". It will create a little web server. It's supposed to show you a URL, probably something like http://0.0.0.0:8000/. Open a private window on your browser, go to that URL, and go to the examples directory.
+** (if "python3 -m http.server", try "python -m http.server")
+* (It's important to use a private window, because you are going to change the code all the time, and since this web browser is super-basic, the browser is going to be stupid about caching, and load the old version.)
