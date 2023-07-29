@@ -181,3 +181,31 @@ Once a language is cliked, it will be hidden from the language list. The languag
 ### Persisting language and input method selection
 
 When user navigates from one editable area to another, the language preference and input method choice for that language will be remembered with the help of preferences system.
+
+## Characters need to be escaped
+
+			[ '\\$', '' ],
+			[ '\\%', '' ],
+			[ '\\^', '' ],
+			[ '\\&', '' ],
+			[ '\\*', '' ],
+			[ '\\(', '' ],
+			[ '\\)', '' ],
+			[ '\\_', '' ],
+			[ '\\+', '' ],
+
+			[ '\\[', '' ],
+			[ '\\]', '' ],
+			[ '\\\\', '' ],
+			[ '\\,', '' ],
+			[ '\\.', '' ],
+			[ '\\/', '' ],
+
+			[ '\\{', '' ],
+			[ '\\}', '' ],
+			[ '\\|', '​' ],
+			[ '\\:', '' ],
+			[ '\\"', '' ],
+			[ '\\<', '' ],
+			[ '\\>', '' ],
+			[ '\\?', '' ]
